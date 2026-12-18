@@ -2,7 +2,8 @@
 
 A real-time, split-screen **Survey Campaign Builder** built with React, Vite, Tailwind CSS, Lucide React, and Lottie React. Configure multi-page survey content, conditional logic, media uploads, and granular visual styling on the left while watching every change update instantaneously inside a live interactive mobile preview on the right.
 
-**Live Deployment URL:** `[Add your Vercel / Netlify deployment URL here]`
+**Live Deployment URL:** [https://survey-campaign-builde-cyan.vercel.app](https://survey-campaign-builde-cyan.vercel.app)
+`
 
 ---
 
